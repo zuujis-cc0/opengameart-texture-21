@@ -1,5 +1,13 @@
 {
- "assets": {},
+ "assets": {
+  "avoid-the-germs-hunt-the-gems-3-misc-unsorted-texture-sources": "f471c81e14112adcf27ab5c16281a780f1ffb8c0",
+  "blue-gas-giant-planet-cubemap-textures": "52e5d2dcb1484c9314df400458877b5b066ec66f",
+  "blueprint-mix": "963154eafd44f7a8d6b6c316e039581ac7d3ed8b",
+  "buttons-back-and-forward-1": "f8fa266e29ef74211347e359238779d448ef7242",
+  "calinous-high-resolution-texture-pack-with-normal-maps": "9dde407fb47532a7ef24e77cff2e9e66358a5729",
+  "caustic-textures": "098470e9088f49d91d0094c243fad298d758609a",
+  "cc0-texture-resources-1-metal": "4a5a009fafbd49ba82767f55a591e99272d03f91"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
